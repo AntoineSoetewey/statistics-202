@@ -13,8 +13,12 @@ the peer review.
 - Renamed the "Data:" heading above the data table to "Data Download:" to make
   clear that its buttons download the data (AntoineSoetewey/statistics-101#18)
 
+## v1.0.1 (2026-05-26)
+
+- Updated unit tests to cover app-specific logic only (`extract` and `validate_inputs` helper functions)
+
 ## v1.0.0 (2026-05-26)
 
 First release, incorporating changes from the JOSE peer review.
 
-- Added unit tests covering the app-specific `extract` and `validate_inputs` helper functions
+- Added unit tests covering the `extract` helper function and simple linear regression computations
