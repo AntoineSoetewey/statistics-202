@@ -1,5 +1,13 @@
 # statistics-202 NEWS
 
+## Development version
+
+- Fixed `tests/testthat.R`, which used `test_check()` (only valid for
+  packages), so that the tests can be run from the repository root
+- Unit tests now expect the coercion warnings raised by `extract()` on
+  non-numeric input
+- Restored the missing v1.0.1 section of this file
+
 ## v2.0.0 (2026-12-02)
 
 Release accompanying the JOSE paper, incorporating the remaining changes from
