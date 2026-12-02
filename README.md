@@ -2,7 +2,7 @@
 
 A Shiny app for performing simple linear regression both by hand and in R.
 
-**Live app:** https://antoinesoetewey.shinyapps.io/statistics-202/
+**Live app:** https://antoinesoetewey-statistics-202.share.connect.posit.cloud/
 
 **Blog post:** https://statsandr.com/blog/a-shiny-app-for-simple-linear-regression-by-hand-and-in-r/
 
