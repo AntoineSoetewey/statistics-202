@@ -17,11 +17,13 @@ test_that("extract strips spaces", {
 })
 
 test_that("extract returns NA for non-numeric input", {
-  expect_true(all(is.na(extract("a, b, c"))))
+  # as.numeric() warns when coercing non-numeric values to NA
+  expect_warning(result <- extract("a, b, c"))
+  expect_true(all(is.na(result)))
 })
 
 test_that("extract returns NA for mixed valid/invalid input", {
-  result <- extract("1, two, 3")
+  expect_warning(result <- extract("1, two, 3"))
   expect_equal(result[1], 1)
   expect_true(is.na(result[2]))
   expect_equal(result[3], 3)
