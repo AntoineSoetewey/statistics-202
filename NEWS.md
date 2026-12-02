@@ -1,9 +1,17 @@
 # statistics-202 NEWS
 
-## Development version
+## v2.0.0 (2026-12-02)
+
+Release accompanying the JOSE paper, incorporating the remaining changes from
+the peer review.
 
 - Migrated hosting from shinyapps.io to Posit Connect Cloud; updated links to
-  the live apps (README, sidebar footer)
+  the live apps (README, sidebar footer) and removed the shinyapps.io
+  deployment configuration
+- Moved the link to the companion blog post to the top of the sidebar panel
+  (AntoineSoetewey/statistics-101#18)
+- Renamed the "Data:" heading above the data table to "Data Download:" to make
+  clear that its buttons download the data (AntoineSoetewey/statistics-101#18)
 
 ## v1.0.0 (2026-05-26)
 
