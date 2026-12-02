@@ -1,3 +1,3 @@
 library(testthat)
 
-test_check("statistics202")
+test_dir("tests/testthat")
