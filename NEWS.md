@@ -2,6 +2,8 @@
 
 ## Development version
 
+- Added `CITATION.cff` and the DOI of the published JOSE paper
+  (<https://doi.org/10.21105/jose.00372>) in the README
 - Fixed `tests/testthat.R`, which used `test_check()` (only valid for
   packages), so that the tests can be run from the repository root
 - Unit tests now expect the coercion warnings raised by `extract()` on
