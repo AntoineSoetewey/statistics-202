@@ -21,7 +21,7 @@ This app is designed to help students understand and perform simple linear regre
 ## Key features
 
 - **Data input** — Enter $x$ and $y$ values directly as comma-separated lists. Summary statistics (means and sample size) are displayed automatically.
-- **By-hand computation** — Shows the OLS formulas for the slope ($\hat{\beta}_1$) and intercept ($\hat{\beta}_0$) with the computed values filled in, so students can follow each calculation step.
+- **By-hand computation** — Shows the OLS formulas for the slope ($\hat{\beta}_1$) and intercept ($\hat{\beta}_0$), each followed by its value computed from the entered data, so students can connect the formulas to the R output.
 - **R output** — Displays the full `lm()` summary, including coefficient estimates, standard errors, t-statistics, p-values, $R^2$, and the F-statistic.
 - **Interactive regression plot** — Renders a scatter plot with the fitted regression line via `ggplot2` and `plotly`. An optional confidence interval band can be toggled on or off.
 - **Automatic interpretation** — Provides a plain-language interpretation of the estimated coefficients based on their statistical significance ($\alpha = 0.05$), including appropriate caveats.
